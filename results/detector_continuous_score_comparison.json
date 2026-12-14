@@ -1,0 +1,86 @@
+{
+  "LSTM": {
+    "k_flag_ema_0.9": {
+      "auroc_vs_all": 0.8122559235839407,
+      "auroc_vs_hetero_only": 0.8020364430596285
+    },
+    "k_flag_ema_0.95": {
+      "auroc_vs_all": 0.8121634880757179,
+      "auroc_vs_hetero_only": 0.8017581561583578
+    },
+    "k_flag_ema_0.99": {
+      "auroc_vs_all": 0.8120213342370569,
+      "auroc_vs_hetero_only": 0.8013301869501467
+    },
+    "z2_ema_0.9": {
+      "auroc_vs_all": 0.9175447870837866,
+      "auroc_vs_hetero_only": 0.8493902737047898
+    },
+    "z2_ema_0.95": {
+      "auroc_vs_all": 0.9182935045537933,
+      "auroc_vs_hetero_only": 0.8472104105571848
+    },
+    "z2_ema_0.99": {
+      "auroc_vs_all": 0.9181935605630145,
+      "auroc_vs_hetero_only": 0.8438230083088953
+    },
+    "mean_sq_resid": {
+      "auroc_vs_all": 0.9181779348020196,
+      "auroc_vs_hetero_only": 0.8421260997067448
+    },
+    "mean_z2": {
+      "auroc_vs_all": 0.9180049353052908,
+      "auroc_vs_hetero_only": 0.8428024193548387
+    },
+    "final_resid": {
+      "auroc_vs_all": 0.9102027087358151,
+      "auroc_vs_hetero_only": 0.8481955645161289
+    },
+    "final_z2": {
+      "auroc_vs_all": 0.9102027087358151,
+      "auroc_vs_hetero_only": 0.8481955645161289
+    }
+  },
+  "Mamba": {
+    "k_flag_ema_0.9": {
+      "auroc_vs_all": 0.7961616434241927,
+      "auroc_vs_hetero_only": 0.7860120356793744
+    },
+    "k_flag_ema_0.95": {
+      "auroc_vs_all": 0.7961186218484666,
+      "auroc_vs_hetero_only": 0.7858825146627566
+    },
+    "k_flag_ema_0.99": {
+      "auroc_vs_all": 0.7960165470720977,
+      "auroc_vs_hetero_only": 0.7855752077223852
+    },
+    "z2_ema_0.9": {
+      "auroc_vs_all": 0.9153971581408186,
+      "auroc_vs_hetero_only": 0.8442298998044965
+    },
+    "z2_ema_0.95": {
+      "auroc_vs_all": 0.9164725960679903,
+      "auroc_vs_hetero_only": 0.8427593475073312
+    },
+    "z2_ema_0.99": {
+      "auroc_vs_all": 0.9170667808497166,
+      "auroc_vs_hetero_only": 0.8405324413489736
+    },
+    "mean_sq_resid": {
+      "auroc_vs_all": 0.9170512565547023,
+      "auroc_vs_hetero_only": 0.8400250488758554
+    },
+    "mean_z2": {
+      "auroc_vs_all": 0.9170305574946831,
+      "auroc_vs_hetero_only": 0.8398497067448683
+    },
+    "final_resid": {
+      "auroc_vs_all": 0.9072231602188416,
+      "auroc_vs_hetero_only": 0.8433244745845553
+    },
+    "final_z2": {
+      "auroc_vs_all": 0.9072231602188416,
+      "auroc_vs_hetero_only": 0.8433244745845553
+    }
+  }
+}
