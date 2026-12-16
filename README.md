@@ -18,10 +18,13 @@ Dergisi).
 | `code/mixed_noise_experiment.py` | Combined persistent + heteroskedastic series | `mixed_noise_experiment.json` | Table 5, Figure 2 |
 | `code/k_detector_auroc.py` | AUC of the loss counter as a detector | `k_detector_auroc.json` | Table 6 |
 | `code/detector_continuous_score.py` | MSE-trained detector-only run (binary, EMA and final-epoch scores) | `detector_continuous_score_comparison.json` | Table 6 |
+| `code/table_stats.py` | Means, standard deviations and Wilcoxon tests of Tables 2–3, the 24 tests of Section 3.4 and their Holm–Bonferroni adjustment, all from the stored JSON files | `table_stats.json` | Tables 2–3, Section 3.4 |
 | `code/make_figures.py` | Figures 1 and 2 from the JSON files | `figures/` | Figures 1–2 |
 
-Each JSON file stores the per-seed test MSE of every method, so all means, standard deviations, dB gains and
-Wilcoxon tests in the article can be recomputed from it.
+The experiment files store the per-seed test MSE of every method, so all means, standard deviations, dB gains and
+Wilcoxon tests in the article can be recomputed from them. `table_stats.py` does this for Tables 2–3 and Section 3.4.
+The exception is `detector_continuous_score_comparison.json`, which stores the AUC of each score averaged over the
+five seeds, as reported in Table 6, and not the per-seed values.
 
 ## Requirements
 
@@ -40,8 +43,11 @@ python lstm_v2_test.py
 python mixed_noise_experiment.py
 python k_detector_auroc.py
 python detector_continuous_score.py
+python table_stats.py
 python make_figures.py
 ```
+
+`table_stats.py` needs no GPU and runs in a few seconds.
 
 Seeds 0–4 are fixed in the scripts. The training series and its contamination pattern are fixed, and the seed
 changes only the weight initialisation and the minibatch order. GPU non-determinism can change the last digits.
